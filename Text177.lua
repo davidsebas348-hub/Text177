@@ -42,7 +42,7 @@ MainFrameCorner.CornerRadius = UDim.new(0,10)
 MinimizeButton.Parent = MainFrame
 MinimizeButton.Size = UDim2.new(0,180,0,20)
 MinimizeButton.Position = UDim2.new(0,0,0,0)
-MinimizeButton.Text = "â–¼"
+MinimizeButton.Text = "CERRAR"
 MinimizeButton.BackgroundColor3 = Color3.fromRGB(80,80,80)
 MinimizeButton.TextColor3 = Color3.fromRGB(255,255,255)
 MinimizeButtonCorner.Parent = MinimizeButton
@@ -103,7 +103,7 @@ MinimizeButton.MouseButton1Click:Connect(function()
     IsMinimized = not IsMinimized
     local TargetSize = IsMinimized and UDim2.new(0,180,0,20) or UDim2.new(0,180,0,150)
     TweenService:Create(MainFrame, TweenInfo.new(0.5,Enum.EasingStyle.Quad,Enum.EasingDirection.Out), {Size=TargetSize}):Play()
-    MinimizeButton.Text = IsMinimized and "â–²" or "â–¼"
+    MinimizeButton.Text = IsMinimized and "ABRIR" or "CERRAR"
 end)
 
 -- Aplicar hitbox invisible
